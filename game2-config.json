@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "player": {
+    "baseAtk": 10,
+    "baseDef": 0,
+    "agility": 10,
+    "maxHp": 100,
+    "maxSanity": 100,
+    "maxFood": 100,
+    "maxWater": 100,
+    "sanityDrainPerMin": 5,
+    "foodDrainPerMin": 5,
+    "waterDrainPerMin": 5,
+    "safeHpRegenPerMin": 5,
+    "sleepSanityRegenPerMin": 15,
+    "sleepHpRegenMult": 2,
+    "unarmoredPoisonDps": 5,
+    "unarmoredPoisonSec": 5,
+    "safeHouseMaxDurability": 100,
+    "safeHouseDrainPerMin": 1,
+    "repairDoorDurability": 10
+  },
+  "zombie": {
+    "hp": 20,
+    "atk": 10,
+    "def": 5,
+    "agility": 5,
+    "attackIntervalSec": 1.15,
+    "viewRadiusTiles": 5,
+    "spawnMinDistTiles": 10,
+    "dayAggroTiles": 10,
+    "nightAggroMult": 2,
+    "daySpawnIntervalSec": 3.75,
+    "nightSpawnRateMult": 2,
+    "maxAlive": 36,
+    "dayDurationSec": 600,
+    "nightDurationSec": 600,
+    "timeScale": 1.0
+  },
+  "armor": {
+    "whiteDef": 10,
+    "whiteMaxDurability": 10,
+    "dropChancePct": 3,
+    "dropMinDurPct": 20,
+    "dropMaxDurPct": 50,
+    "synthBonusMult": 1.25
+  },
+  "weapon": {
+    "knifeAtk": 2,
+    "knifeMaxDurability": 20,
+    "knifeRangeTiles": 1.55,
+    "knifeCooldownSec": 0.42,
+    "axeAtk": 1,
+    "axeMaxDurability": 20,
+    "pickaxeAtk": 1,
+    "pickaxeMaxDurability": 20,
+    "hammerAtk": 1,
+    "hammerMaxDurability": 40,
+    "hammerRepairDurCost": 2,
+    "dropChancePct": 2,
+    "dropMinDurPct": 20,
+    "dropMaxDurPct": 50,
+    "synthBonusMult": 1.25
+  },
+  "material": {
+    "woodDropPct": 10,
+    "stoneDropPct": 10,
+    "maxStack": 20,
+    "repairDoorWoodCost": 10,
+    "repairDoorStoneCost": 10,
+    "treeChopHits": 3,
+    "treeWoodYield": 10,
+    "rockMineHits": 5,
+    "rockStoneYield": 10,
+    "kitchenLootPct": 10,
+    "bedroomGearPct": 10,
+    "bedroomHammerPct": 1
+  },
+  "food": {
+    "riceDropPct": 10,
+    "flourDropPct": 10,
+    "riceRestore": 2,
+    "flourRestore": 2,
+    "maxStack": 20
+  },
+  "water": {
+    "waterDropPct": 5,
+    "waterRestore": 5,
+    "maxStack": 20
+  },
+  "medicine": {
+    "bandageDropPct": 0,
+    "antidoteDropPct": 0,
+    "bandageHealHp": 25,
+    "antidoteHealHp": 10,
+    "antidoteRestoreSanity": 10,
+    "maxStack": 20
+  }
+}
