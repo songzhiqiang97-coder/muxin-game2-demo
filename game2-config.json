@@ -80,6 +80,7 @@
     "carBreakHits": 8,
     "carIronYield": 3,
     "kitchenLootPct": 10,
+    "livingLootPct": 10,
     "bedroomGearPct": 10,
     "bedroomHammerPct": 1
   },
