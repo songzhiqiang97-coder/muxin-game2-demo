@@ -33,7 +33,9 @@
     "nightAggroMult": 2,
     "daySpawnIntervalSec": 3.75,
     "nightSpawnRateMult": 2,
-    "maxAlive": 36,
+    "maxAlive": 100,
+    "despawnDistTiles": 50,
+    "despawnDelaySec": 1.0,
     "dayDurationSec": 600,
     "nightDurationSec": 600,
     "timeScale": 1.0
