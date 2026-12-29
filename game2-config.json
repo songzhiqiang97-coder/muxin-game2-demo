@@ -84,7 +84,8 @@
     "kitchenLootPct": 10,
     "livingLootPct": 10,
     "bedroomGearPct": 10,
-    "bedroomHammerPct": 1
+    "bedroomHammerPct": 1,
+    "extraFoodWaterRoomPct": 20
   },
   "food": {
     "riceDropPct": 10,
